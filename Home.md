@@ -1,6 +1,6 @@
 Folding@Home日本語翻訳チームへようこそ！
 
-English version here: [Home (English)](../Home-%28English%29)
+English version here: [Home (English)](Home-%28English%29)
 
 ## 参加方法
 * まず、[**メインリポジトリのREADME**](https://github.com/FoldingCommunity/Translate/blob/master/README.md)をよくお読みください
