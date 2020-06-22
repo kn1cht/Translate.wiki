@@ -1,6 +1,6 @@
 Welcome to the Japanese translation Team for Folding@Home!
 
-日本語はこちら：[Home](../Home)
+日本語はこちら：[Home](Home)
 
 ## Contributing
 * First, please read [**this repositorie's README**](https://github.com/FoldingCommunity/Translate/blob/master/README.md) carefully!
