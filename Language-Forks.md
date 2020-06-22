@@ -6,8 +6,8 @@ These are forked repositories for each language team.
 | de-DE    	| https://github.com/max-dau/Translate          	|
 | en-US    	| 	|
 | es-ES    	| 	|
-| fr-fr    	| 	|
-| it-it    	| 	|
+| fr-FS    	| 	|
+| it-IT    	| 	|
 | ja-JP    	| 	|
 | ko-KR    	| https://github.com/haseokwoo/Translate        	|
 | nl-NL    	| 	|
