@@ -42,6 +42,7 @@ English version here: [Home (English)](Home-%28English%29)
 | English 	| 日本語（OK例） 	| 日本語（NG例） 	| 備考 	|
 |-	|-	|-	|-	|
 | Folding@home 	| Folding@home 	|  	|  	|
+| we | 私たち	|  	|  	|
 | COVID-19 	| COVID-19 	| コロナ、コロナウイルス 	| 「新型コロナウイルス感染症」という日本政府の用語を使う手もありますが、英語がCOVID-19で統一しているようなのでこちらにしました 	|
 | protein(s) 	| タンパク質 	| たんぱく質 	|  	|
 | computer 	| コンピューター 	| コンピュータ 	| JTFスタイルガイドの長音ルールによる 	|
